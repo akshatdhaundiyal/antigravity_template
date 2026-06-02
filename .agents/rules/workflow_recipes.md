@@ -1,3 +1,9 @@
+---
+name: Workflow Recipes
+description: Step-by-step guides for adding backend resources, UI features, lifecycle management, and troubleshooting.
+activation: Always On
+---
+
 # Workflow Recipes
 
 Step-by-step guides for common development tasks to ensure consistency and quality.
